@@ -317,6 +317,8 @@
 |Feb 26|[I Parry Everything](https://j-novel.club/series/i-parry-everything#volume-12 "J-Novel Club")|12|J-Novel Club|🖥️|
 |Feb 26|[The Frontier Lord Begins with Zero Subjects](https://j-novel.club/series/the-frontier-lord-begins-with-zero-subjects#volume-15 "J-Novel Club")|15|J-Novel Club|🖥️|
 |Feb 28|[Soup Forest: The Story of the Woman Who Speaks with Animals and the Former Mercenary](https://crossinfworld.com/Soup-Forest-The-Story-of-the-Woman-Who-Speaks-with-Animals-and-the-Former-Mercenary-Vol-3.html "Cross Infinite World")|3|Cross Infinite World|🖥️|
+|Feb 28|[The Disfavored Prince is a Genius Alchemist](https://hanashi.media/ebooks/the-disfavored-prince-is-a-genius-alchemist-vol-4 "Hanashi Media")|4|Hanashi Media|🖥️|
+|Feb 28|[The New Gate](https://hanashi.media/ebooks/the-new-gate-vol-6 "Hanashi Media")|6|Hanashi Media|🖥️|
 
 ### March
 
