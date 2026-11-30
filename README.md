@@ -177,6 +177,7 @@
 |Dec 30|[Reincarnated as a Poor Farmer in Another World](https://hanashi.media/ebooks/reincarnated-as-a-poor-farmer-in-another-world-vol-3 "Hanashi Media")|3|Hanashi Media|🖥️|
 |Dec 30|[Reincarnated Onmyoji](https://hanashi.media/ebooks/reincarnated-onmyoji-vol-3 "Hanashi Media")|3|Hanashi Media|🖥️|
 |Dec 31|[Haibara's Teenage New Game+](https://j-novel.club/series/haibara-s-teenage-new-game#volume-11 "J-Novel Club")|11|J-Novel Club|🖥️|
+|Dec 31|[I Sell One-Night Dreams, So Why Does the Hero Want Forever?](https://crossinfworld.com/I-Sell-One-Night-Dreams-So-Why-Does-the-Hero-Want-Forever-Vol-1.html "Cross Infinite World")|1|Cross Infinite World|🖥️|
 |Dec 31|[The Berserker NPC Unknowingly Destroys the World](https://sevenseasentertainment.com/books/the-berserker-npc-unknowingly-destroys-the-world-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Dec 31|[Virgin Knight: I Became the Frontier Lord in a World Ruled by Women](https://sevenseasentertainment.com/books/virgin-knight-i-became-the-frontier-lord-in-a-world-ruled-by-women-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️|
 
@@ -257,6 +258,9 @@
 |Jan 29|[The Otome Heroine's Fight for Survival](https://j-novel.club/series/the-otome-heroine-s-fight-for-survival#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Jan 30|[An Observation Log of My Wife Who Calls Herself a Villainess](https://hanashi.media/ebooks/an-observation-log-of-my-wife-vol-6 "Hanashi Media")|6|Hanashi Media|🖥️|
 |Jan 30|[I Saved Myself with a Potion!](https://hanashi.media/ebooks/i-saved-myself-with-a-potion-vol-4 "Hanashi Media")|4|Hanashi Media|🖥️|
+|Jan 30|[The New Gate](https://hanashi.media/ebooks/the-new-gate-vol-6 "Hanashi Media")|6|Hanashi Media|🖥️|
+|Jan 31|[The Twilight Witch and the Daybreak Knight](https://crossinfworld.com/The-Twilight-Witch-and-the-Daybreak-Knight-Vol-1.html "Cross Infinite World")|1|Cross Infinite World|🖥️|
+|Jan 31|[We'll Make Her King! The Ultimate Party of Screwballs Scheme from the Shadows for Their Former Leader](https://crossinfworld.com/We-Will-Make-Her-King-The-Ultimate-Party-of-Screwballs-Scheme-from-the-Shadows-for-Their-Former-Leader-Vol-1.html "Cross Infinite World")|1|Cross Infinite World|🖥️|
 
 ### February
 
@@ -305,7 +309,9 @@
 |Feb 16|[Reborn as an Aristocratic Scoundrel, I Broke the Game and Mastered Magic Beyond Limits!](https://sevenseasentertainment.com/books/reborn-as-an-aristocratic-scoundrel-i-broke-the-game-and-mastered-magic-beyond-limits-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |Feb 16|[Rebuild World](https://j-novel.club/series/rebuild-world#volume-14 "J-Novel Club")|9.1|J-Novel Club|🖥️|
 |Feb 16|[The Water Magician: Arc 2](https://j-novel.club/series/the-water-magician#volume-8 "J-Novel Club")|1|J-Novel Club|🖥️|
+|Feb 17|[The Poison King: Now that I've Gained Ultimate Power, the Bewitching Beauties in My Harem Can't Get Enough of Me](https://j-novel.club/series/the-poison-king-now-that-i-ve-gained-ultimate-power-the-bewitching-beauties-in-my-harem-can-t-get-enough-of-me#volume-9 "J-Novel Club")|9|J-Novel Club|🖥️|
 |Feb 18|[Being Famous Is NEET! Going Sister-Rank on Livestream](https://j-novel.club/series/being-famous-is-neet-going-sister-rank-on-livestream#volume-2 "J-Novel Club")|2|J-Novel Club|🖥️|
+|Feb 18|[Chivalry of a Failed Knight](https://j-novel.club/series/chivalry-of-a-failed-knight#volume-14 "J-Novel Club")|13|J-Novel Club|🖥️|
 |Feb 18|[Long Story Short, I'm Living in the Mountains](https://j-novel.club/series/long-story-short-i-m-living-in-the-mountains#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Feb 18|[Record of a Reincarnated Chancellor: I Was Summoned by a Hopeless Demon Lord to Rebuild Her Army](https://sevenseasentertainment.com/books/record-of-a-reincarnated-chancellor-i-was-summoned-by-a-hopeless-demon-lord-to-rebuild-her-army-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Feb 18|[The Faceless Mercenary Wants to Settle Down: Homestead at the Edge of the Galaxy](https://sevenseasentertainment.com/books/the-faceless-mercenary-wants-to-settle-down-homestead-at-the-edge-of-the-galaxy-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
@@ -317,8 +323,8 @@
 |Feb 26|[I Parry Everything](https://j-novel.club/series/i-parry-everything#volume-12 "J-Novel Club")|12|J-Novel Club|🖥️|
 |Feb 26|[The Frontier Lord Begins with Zero Subjects](https://j-novel.club/series/the-frontier-lord-begins-with-zero-subjects#volume-15 "J-Novel Club")|15|J-Novel Club|🖥️|
 |Feb 28|[Soup Forest: The Story of the Woman Who Speaks with Animals and the Former Mercenary](https://crossinfworld.com/Soup-Forest-The-Story-of-the-Woman-Who-Speaks-with-Animals-and-the-Former-Mercenary-Vol-3.html "Cross Infinite World")|3|Cross Infinite World|🖥️|
+|Feb 28|[The Banished Saint and the Cursed Wolf's Foodie Frontier Life](https://crossinfworld.com/The-Banished-Saint-and-the-Cursed-Wolfs-Foodie-Frontier-Life.html "Cross Infinite World")|1|Cross Infinite World|🖥️|
 |Feb 28|[The Disfavored Prince is a Genius Alchemist](https://hanashi.media/ebooks/the-disfavored-prince-is-a-genius-alchemist-vol-4 "Hanashi Media")|4|Hanashi Media|🖥️|
-|Feb 28|[The New Gate](https://hanashi.media/ebooks/the-new-gate-vol-6 "Hanashi Media")|6|Hanashi Media|🖥️|
 
 ### March
 
