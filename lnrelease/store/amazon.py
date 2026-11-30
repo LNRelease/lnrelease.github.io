@@ -91,7 +91,7 @@ def strpdate(s: str) -> datetime.date | None:
 
 
 def error(content: bytes) -> bool:
-    return b'"/errors/validateCaptcha"' in content or b'"challenge-container"' in content
+    return b'/validateCaptcha"' in content or b'"challenge-container"' in content
 
 
 def parse(session: Session, links: list[str], *,

@@ -26,6 +26,7 @@ PUBLISHERS = {
     'Hanashi Media': 'Hanashi Media',
     'Ivy Press': '',
     'Dreamscape Lore': 'J-Novel Club',
+    'Dreamscape Media': 'J-Novel Club',
     'J-Novel Club': 'J-Novel Club',
     'JNC Audio': 'J-Novel Club',
     'Tantor Media': 'J-Novel Club',

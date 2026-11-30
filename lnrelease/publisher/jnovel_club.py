@@ -38,6 +38,8 @@ def _parse(series: Series, info: dict[str, list[Info]],
 
     letters(main_info, main_books)
     copy(series, info, books)
+    if any(b is None for b in books.get('Audiobook', ())):
+        guess(series, {'Audiobook': info['Audiobook']}, {'Audiobook': books['Audiobook']})
     check(series, info, books)
     return books
 
