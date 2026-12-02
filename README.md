@@ -258,7 +258,6 @@
 |Jan 29|[The Otome Heroine's Fight for Survival](https://j-novel.club/series/the-otome-heroine-s-fight-for-survival#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Jan 30|[An Observation Log of My Wife Who Calls Herself a Villainess](https://hanashi.media/ebooks/an-observation-log-of-my-wife-vol-6 "Hanashi Media")|6|Hanashi Media|🖥️|
 |Jan 30|[I Saved Myself with a Potion!](https://hanashi.media/ebooks/i-saved-myself-with-a-potion-vol-4 "Hanashi Media")|4|Hanashi Media|🖥️|
-|Jan 30|[The New Gate](https://hanashi.media/ebooks/the-new-gate-vol-6 "Hanashi Media")|6|Hanashi Media|🖥️|
 |Jan 31|[The Twilight Witch and the Daybreak Knight](https://crossinfworld.com/The-Twilight-Witch-and-the-Daybreak-Knight-Vol-1.html "Cross Infinite World")|1|Cross Infinite World|🖥️|
 |Jan 31|[We'll Make Her King! The Ultimate Party of Screwballs Scheme from the Shadows for Their Former Leader](https://crossinfworld.com/We-Will-Make-Her-King-The-Ultimate-Party-of-Screwballs-Scheme-from-the-Shadows-for-Their-Former-Leader-Vol-1.html "Cross Infinite World")|1|Cross Infinite World|🖥️|
 
@@ -325,6 +324,7 @@
 |Feb 28|[Soup Forest: The Story of the Woman Who Speaks with Animals and the Former Mercenary](https://crossinfworld.com/Soup-Forest-The-Story-of-the-Woman-Who-Speaks-with-Animals-and-the-Former-Mercenary-Vol-3.html "Cross Infinite World")|3|Cross Infinite World|🖥️|
 |Feb 28|[The Banished Saint and the Cursed Wolf's Foodie Frontier Life](https://crossinfworld.com/The-Banished-Saint-and-the-Cursed-Wolfs-Foodie-Frontier-Life.html "Cross Infinite World")|1|Cross Infinite World|🖥️|
 |Feb 28|[The Disfavored Prince is a Genius Alchemist](https://hanashi.media/ebooks/the-disfavored-prince-is-a-genius-alchemist-vol-4 "Hanashi Media")|4|Hanashi Media|🖥️|
+|Feb 28|[The New Gate](https://hanashi.media/ebooks/the-new-gate-vol-6 "Hanashi Media")|6|Hanashi Media|🖥️|
 
 ### March
 
@@ -363,6 +363,7 @@
 |Mar 16|[Backstabbed in a Backwater Dungeon: My Trusted Companions Tried to Kill Me, But Thanks to the Gift of an Unlimited Gacha I Got LVL 9999 Friends and Am Out For Revenge on My Former Party Members and the World](https://j-novel.club/series/backstabbed-in-a-backwater-dungeon#volume-15 "J-Novel Club")|15|J-Novel Club|🖥️|
 |Mar 16|[My Girlfriend Cheated on Me, and Now My Flirty Underclassman Won't Leave Me Alone](https://sevenseasentertainment.com/books/my-girlfriend-cheated-on-me-and-now-my-flirty-underclassman-wont-leave-me-alone-light-novel-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|📖|
 |Mar 17|[After-School Dungeon Diver: Level Grinding in Another World](https://j-novel.club/series/after-school-dungeon-diver-level-grinding-in-another-world#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
+|Mar 18|[Isekai Walking](https://j-novel.club/series/isekai-walking#volume-9 "J-Novel Club")|9|J-Novel Club|🖥️|
 |Mar 18|[Sagrada Reset Book 1 – A Cat, a Ghost, and a Revolutionary Sunday](https://sevenseasentertainment.com/books/sagrada-reset-book-1-a-cat-a-ghost-and-a-revolutionary-sunday-light-novel-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Mar 18|[The One-Eyed, One-Armed, One-Legged Sorcerer](https://sevenseasentertainment.com/books/the-one-eyed-one-armed-one-legged-sorcerer-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |Mar 22|[A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://j-novel.club/series/a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires#volume-3 "J-Novel Club")|3|J-Novel Club|📖|
@@ -386,6 +387,7 @@
 |Apr 12|[Chivalry of a Failed Knight](https://j-novel.club/series/chivalry-of-a-failed-knight#volume-1 "J-Novel Club")|1-3|J-Novel Club|📖|
 |Apr 12|[From Villainess to Healer](https://j-novel.club/series/from-villainess-to-healer#volume-5 "J-Novel Club")|5|J-Novel Club|📖|
 |Apr 12|[My Next Life as a Villainess: All Routes Lead to Doom!](https://j-novel.club/series/my-next-life-as-a-villainess-all-routes-lead-to-doom#volume-15 "J-Novel Club")|15|J-Novel Club|📖|
+|Apr 12|[Proud to Be the Villainess](https://j-novel.club/series/proud-to-be-the-villainess#volume-4 "J-Novel Club")|4|J-Novel Club|🖥️|
 |Apr 12|[Tearmoon Empire Short Story Collection](https://j-novel.club/series/tearmoon-empire#volume-19 "J-Novel Club")|1|J-Novel Club|📖|
 |Apr 13|[A Certain Magical Index NT](https://yenpress.com/titles/9798855444582-a-certain-magical-index-nt-vol-7-light-novel "Yen Press")|7|Yen Press|🖥️📖|
 |Apr 13|[And Thus, the Wizard Noi Garené Became a Bride 100 Years Later](https://yenpress.com/titles/9798855442182-and-thus-the-wizard-noi-garene-became-a-bride-100-years-later-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
@@ -420,8 +422,24 @@
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |May 02|[The Merchant Heiress is Unstoppable with the Power of Money](https://hanashi.media/ebooks/the-merchant-heiress-is-unstoppable-with-the-power-of-money-vol-1 "Hanashi Media")|1|Hanashi Media|🖥️|
+|May 11|[Alya Sometimes Hides Her Feelings in Russian](https://yenpress.com/titles/9798855447859-alya-sometimes-hides-her-feelings-in-russian-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
+|May 11|[An Archdemon's Dilemma: How to Love Your Elf Bride](https://yenpress.com/titles/9781718357204-an-archdemon-s-dilemma-how-to-love-your-elf-bride-volume-21-light-novel "J-Novel Club")|21|J-Novel Club|📖|
 |May 11|[Betrothed to My Sister's Ex](https://sevenseasentertainment.com/books/betrothed-to-my-sisters-ex-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
+|May 11|[Black Summoner](https://yenpress.com/titles/9781975392352-black-summoner-vol-9-light-novel "J-Novel Club")|9|J-Novel Club|📖|
+|May 11|[Bride of the Barrier Master](https://yenpress.com/titles/9798855445350-bride-of-the-barrier-master-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
+|May 11|[Buying a Classmate Once a Week](https://yenpress.com/titles/9798855431100-buying-a-classmate-once-a-week-vol-3-light-novel "Yen Press")|3|Yen Press|🖥️📖|
+|May 11|['Cause I'm Freedom!](https://yenpress.com/titles/9798855447361-cause-i-m-freedom-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|May 11|[Fate/strange Fake](https://yenpress.com/titles/9798855440959-fate-strange-fake-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|May 11|[Four Child Life](https://yenpress.com/titles/9798855404074-four-child-life-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
+|May 11|[I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too](https://yenpress.com/titles/9798855449723-i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-vol-9-light-novel "Yen Press")|9|Yen Press|🖥️📖|
+|May 11|[Infinite Dendrogram](https://yenpress.com/titles/9781718355224-infinite-dendrogram-volume-23-light-novel "J-Novel Club")|23|J-Novel Club|📖|
+|May 11|[Kino's Journey](https://yenpress.com/titles/9798855443295-kino-s-journey-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
+|May 11|[[Oshi No Ko] Étude for Two](https://yenpress.com/titles/9798855441284-oshi-no-ko-etude-for-two "Yen Press")|1|Yen Press|🖥️📖|
+|May 11|[Playing Death Games to Put Food on the Table](https://yenpress.com/titles/9798855437713-playing-death-games-to-put-food-on-the-table-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |May 11|[She Professed Herself Pupil of the Wise Man](https://sevenseasentertainment.com/books/she-professed-herself-pupil-of-the-wise-man-light-novel-vol-19/ "Seven Seas Entertainment")|19|Seven Seas Entertainment|🖥️📖|
+|May 11|[The Chef of the Adventurers' Tavern](https://yenpress.com/titles/9798855430189-the-chef-of-the-adventurers-tavern-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|May 11|[The Other World's Books Depend on the Bean Counter](https://yenpress.com/titles/9798855447828-the-other-world-s-books-depend-on-the-bean-counter-vol-4-light-novel "Yen Press")|4|Yen Press|🖥️📖|
+|May 11|[Therefore, First Love Was Proven](https://yenpress.com/titles/9798855440645-therefore-first-love-was-proven-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 11|[Trapped in a Dating Sim: Otome Games Are Tough For Us, Too!](https://sevenseasentertainment.com/books/trapped-in-a-dating-sim-otome-games-are-tough-for-us-too-light-novel-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|🖥️📖|
 |May 13|[Predator Witches](https://sevenseasentertainment.com/books/predator-witches-light-novel-vol-3-ebook/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|🖥️|
 |May 18|[Gear × Magic: Reincarnated as an Engineer, I'll Save the Villainous Princess](https://sevenseasentertainment.com/books/gear-x-magic-reincarnated-as-an-engineer-ill-save-the-villainous-princess-light-novel-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
@@ -429,7 +447,10 @@
 |May 18|[Loner Life in Another World](https://sevenseasentertainment.com/books/loner-life-in-another-world-light-novel-vol-16/ "Seven Seas Entertainment")|16|Seven Seas Entertainment|🖥️📖|
 |May 18|[Villager A Wants to Save the Villainess No Matter What!](https://sevenseasentertainment.com/books/villager-a-wants-to-save-the-villainess-no-matter-what-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |May 20|[I Reincarnated as the “Villain” Commander of an Order of Knights](https://sevenseasentertainment.com/books/i-reincarnated-as-the-villain-commander-of-an-order-of-knights-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
+|May 25|[A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://yenpress.com/titles/9781718386716-a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires-volume-4-light-novel "J-Novel Club")|4|J-Novel Club|📖|
 |May 25|[Chronicles of an Aristocrat Reborn in Another World](https://sevenseasentertainment.com/books/chronicles-of-an-aristocrat-reborn-in-another-world-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
+|May 25|[D-Genesis: Three Years after the Dungeons Appeared](https://yenpress.com/titles/9781718329317-d-genesis-three-years-after-the-dungeons-appeared-volume-2-light-novel "J-Novel Club")|2|J-Novel Club|📖|
+|May 25|[Min-Maxing My TRPG Build in Another World](https://yenpress.com/titles/9781718323988-min-maxing-my-trpg-build-in-another-world-volume-4-canto-i-light-novel "J-Novel Club")|4.1|J-Novel Club|📖|
 |May 25|[The Most Heretical Last Boss Queen: From Villainess to Savior](https://sevenseasentertainment.com/books/the-most-heretical-last-boss-queen-from-villainess-to-savior-light-novel-vol-12/ "Seven Seas Entertainment")|12|Seven Seas Entertainment|🖥️📖|
 |May 27|[A Serious Error in Chihaya-chan's Reputation](https://sevenseasentertainment.com/books/a-serious-error-in-chihaya-chans-reputation-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 
