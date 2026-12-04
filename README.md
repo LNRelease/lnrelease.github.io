@@ -342,6 +342,7 @@
 |Mar 04|[Tearmoon Empire Short Story Collection](https://j-novel.club/series/tearmoon-empire#volume-20 "J-Novel Club")|2|J-Novel Club|🖥️|
 |Mar 04|[Wandmaker of the Ruined World](https://sevenseasentertainment.com/books/wandmaker-of-the-ruined-world-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Mar 05|[Heir to a Monstermancer](https://j-novel.club/series/heir-to-a-monstermancer#volume-3 "J-Novel Club")|3|J-Novel Club|🖥️|
+|Mar 05|[Record of Wortenia War](https://j-novel.club/series/record-of-wortenia-war#volume-32 "J-Novel Club")|32|J-Novel Club|🖥️|
 |Mar 08|[From Villainess to Healer](https://j-novel.club/series/from-villainess-to-healer#volume-4 "J-Novel Club")|4|J-Novel Club|📖|
 |Mar 08|[Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://j-novel.club/series/making-magic#volume-9 "J-Novel Club")|9|J-Novel Club|📖|
 |Mar 08|[My Quiet Blacksmith Life in Another World](https://j-novel.club/series/my-quiet-blacksmith-life-in-another-world#volume-12 "J-Novel Club")|12|J-Novel Club|📖|
@@ -372,6 +373,7 @@
 |Mar 18|[Isekai Walking](https://j-novel.club/series/isekai-walking#volume-9 "J-Novel Club")|9|J-Novel Club|🖥️|
 |Mar 18|[Sagrada Reset Book 1 – A Cat, a Ghost, and a Revolutionary Sunday](https://sevenseasentertainment.com/books/sagrada-reset-book-1-a-cat-a-ghost-and-a-revolutionary-sunday-light-novel-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Mar 18|[The One-Eyed, One-Armed, One-Legged Sorcerer](https://sevenseasentertainment.com/books/the-one-eyed-one-armed-one-legged-sorcerer-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
+|Mar 19|[A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://j-novel.club/series/a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires#volume-8 "J-Novel Club")|8|J-Novel Club|🖥️|
 |Mar 22|[A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://j-novel.club/series/a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires#volume-3 "J-Novel Club")|3|J-Novel Club|📖|
 |Mar 22|[Haibara's Teenage New Game+](https://j-novel.club/series/haibara-s-teenage-new-game#volume-2 "J-Novel Club")|2|J-Novel Club|📖|
 |Mar 22|[Min-Maxing My TRPG Build in Another World](https://j-novel.club/series/min-maxing-my-trpg-build-in-another-world#volume-3 "J-Novel Club")|3|J-Novel Club|📖|
@@ -399,7 +401,7 @@
 |Apr 12|[Tearmoon Empire Short Story Collection](https://j-novel.club/series/tearmoon-empire#volume-19 "J-Novel Club")|1|J-Novel Club|📖|
 |Apr 13|[A Certain Magical Index NT](https://yenpress.com/titles/9798855444582-a-certain-magical-index-nt-vol-7-light-novel "Yen Press")|7|Yen Press|🖥️📖|
 |Apr 13|[And Thus, the Wizard Noi Garené Became a Bride 100 Years Later](https://yenpress.com/titles/9798855442182-and-thus-the-wizard-noi-garene-became-a-bride-100-years-later-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
-|Apr 13|[Associate Professor Akira Takatsuki's Conjecture EX](https://yenpress.com/titles/9798855410273-associate-professor-akira-takatsuki-s-conjecture-ex-2 "Yen Press")|2|Yen Press|🖥️📖|
+|Apr 13|[Associate Professor Akira Takatsuki's Conjecture Ex](https://yenpress.com/titles/9798855410273-associate-professor-akira-takatsuki-s-conjecture-ex-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Apr 13|[Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://yenpress.com/titles/9798855448283-bofuri-i-don-t-want-to-get-hurt-so-i-ll-max-out-my-defense-vol-19-light-novel "Yen Press")|19|Yen Press|🖥️📖|
 |Apr 13|[Chivalry of a Failed Knight: Collector's Edition 1](https://yenpress.com/titles/9781718347656-chivalry-of-a-failed-knight-collector-s-edition-1-light-novel "J-Novel Club")|1|J-Novel Club|📖|
 |Apr 13|[Cross-Dressing Villainess Cecilia Sylvie: Extra Round!](https://yenpress.com/titles/9798855438192-cross-dressing-villainess-cecilia-sylvie-extra-round "Yen Press")|1|Yen Press|🖥️📖|
@@ -410,6 +412,7 @@
 |Apr 13|[My Yandere Girlfriend Hiding in the Dungeon Kills Me Over and Over Again](https://yenpress.com/titles/9798855428827-my-yandere-girlfriend-hiding-in-the-dungeon-kills-me-over-and-over-again-vol-2-light-novel "Yen Press")|2|Yen Press|🖥️📖|
 |Apr 13|[Sasaki and Peeps](https://yenpress.com/titles/9798855446739-sasaki-and-peeps-vol-11-light-novel "Yen Press")|11|Yen Press|🖥️📖|
 |Apr 13|[Tale of the Wizrain Kingdom: The Nation's Dragon Guardian Is Reborn as a Downtrodden Young Lady](https://yenpress.com/titles/9798855435238-tale-of-the-wizrain-kingdom-the-nation-s-dragon-guardian-is-reborn-as-a-downtrodden-young-lady-vol-2-light-novel "Yen Press")|2|Yen Press|🖥️📖|
+|Apr 13|[The Death Mage](https://bookwalker.com/volume/3TGHMR62F0J0/the-death-mage-volume-7 "One Peace Books")|7|One Peace Books|🖥️|
 |Apr 13|[The Devil Princess](https://sevenseasentertainment.com/books/the-devil-princess-light-novel-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[The Girls Adrift Among the Stars](https://yenpress.com/titles/9798855441352-the-girls-adrift-among-the-stars-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 13|[The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://yenpress.com/titles/9798855422832-the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady-vol-10-novel "Yen Press")|10|Yen Press|🖥️📖|
@@ -420,6 +423,7 @@
 |Apr 13|[Your Castle's Little Helper](https://yenpress.com/titles/9798855432282-your-castle-s-little-helper-vol-2-light-novel "Yen Press")|2|Yen Press|🖥️📖|
 |Apr 15|[Revenge of the Soul Eater: Cast Out as a Weakling by My Sword Saint Father](https://j-novel.club/series/revenge-of-the-soul-eater-cast-out-as-a-weakling-by-my-sword-saint-father#volume-8 "J-Novel Club")|8|J-Novel Club|🖥️|
 |Apr 20|[The Weakest Tamer Began a Journey to Pick Up Trash](https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|🖥️📖|
+|Apr 20|[The Wrong Way to Use Healing Magic](https://bookwalker.com/volume/0T684116NG3G/the-wrong-way-to-use-healing-magic-volume-7 "One Peace Books")|7|One Peace Books|🖥️|
 |Apr 22|[The Berserker NPC Unknowingly Destroys the World](https://sevenseasentertainment.com/books/the-berserker-npc-unknowingly-destroys-the-world-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |Apr 26|[Pens Down, Swords Up: Throw Your Studies to the Wind](https://j-novel.club/series/pens-down-swords-up#volume-1 "J-Novel Club")|1|J-Novel Club|📖|
 |Apr 26|[Rebuild World](https://j-novel.club/series/rebuild-world#volume-1 "J-Novel Club")|1.1|J-Novel Club|📖|
