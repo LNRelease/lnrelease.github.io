@@ -191,14 +191,11 @@
 |Jan 02|[Living It Up in Another World Until I Get Bored](https://hanashi.media/ebooks/living-it-up-in-another-world-until-i-get-bored-vol-1-a-thirty-something-nobodys-carefree-life "Hanashi Media")|1|Hanashi Media|🖥️|
 |Jan 04|[Black Summoner](https://j-novel.club/series/black-summoner#volume-23 "J-Novel Club")|23|J-Novel Club|🖥️|
 |Jan 04|[Flung into a New World? Time to Lift the 200-Year Curse!](https://j-novel.club/series/flung-into-a-new-world-time-to-lift-the-200-year-curse#volume-6 "J-Novel Club")|6|J-Novel Club|🖥️|
-|Jan 05|[Reincarnated as a Sword](https://sevenseasentertainment.com/books/reincarnated-as-a-sword-light-novel-vol-20/ "Seven Seas Entertainment")|20|Seven Seas Entertainment|📖|
-|Jan 05|[Saving a Weapon Shop from Bankruptcy after the Demon King's Defeat](https://sevenseasentertainment.com/books/saving-a-weapon-shop-from-bankruptcy-after-the-demon-kings-defeat-light-novel-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
-|Jan 05|[The Weakest Tamer Began a Journey to Pick Up Trash](https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-14/ "Seven Seas Entertainment")|14|Seven Seas Entertainment|📖|
 |Jan 05|[You Were Experienced, I Was Not: Our Dating Story](https://j-novel.club/series/you-were-experienced-i-was-not-our-dating-story#volume-10 "J-Novel Club")|10|J-Novel Club|🖥️|
 |Jan 07|[I Became a Necromancer After Beating Up My Angel Guide and Accidentally Triggered the Apocalypse](https://sevenseasentertainment.com/books/i-became-a-necromancer-after-beating-up-my-angel-guide-and-accidentally-triggered-the-apocalypse-light-novel-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Jan 07|[Predator Witches](https://sevenseasentertainment.com/books/predator-witches-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
+|Jan 07|[Villager A Wants to Save the Villainess No Matter What!](https://sevenseasentertainment.com/books/villager-a-wants-to-save-the-villainess-no-matter-what-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Jan 08|[Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://j-novel.club/series/making-magic#volume-10 "J-Novel Club")|10|J-Novel Club|🖥️|
-|Jan 08|[Villager A Wants to Save the Villainess No Matter What!](https://sevenseasentertainment.com/books/villager-a-wants-to-save-the-villainess-no-matter-what-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Jan 09|[Shimotsuki-San Has a Thing for a Background Character](https://hanashi.media/ebooks/shimotsuki-san-has-a-thing-for-a-background-character-vol-1 "Hanashi Media")|1|Hanashi Media|🖥️|
 |Jan 11|[Ascendance of a Bookworm: Hannelore's Fifth Year at the Royal Academy](https://j-novel.club/series/ascendance-of-a-bookworm-hannelore-s-fifth-year-at-the-royal-academy#volume-3 "J-Novel Club")|3|J-Novel Club|🖥️|
 |Jan 11|[By the Grace of the Gods](https://j-novel.club/series/by-the-grace-of-the-gods#volume-17 "J-Novel Club")|17|J-Novel Club|📖|
@@ -216,12 +213,15 @@
 |Jan 12|[Let's Begin, a Battle Without the Hero](https://yenpress.com/titles/9798855440102-let-s-begin-a-battle-without-the-hero "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 12|[Reborn to Master the Blade: From Hero-King to Extraordinary Squire](https://yenpress.com/titles/9798855447422-reborn-to-master-the-blade-from-hero-king-to-extraordinary-squire-vol-10-light-novel "J-Novel Club")|10|J-Novel Club|📖|
 |Jan 12|[Reincarnated as a Dragon Hatchling](https://sevenseasentertainment.com/books/reincarnated-as-a-dragon-hatchling-light-novel-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|🖥️📖|
+|Jan 12|[Reincarnated as a Sword](https://sevenseasentertainment.com/books/reincarnated-as-a-sword-light-novel-vol-20/ "Seven Seas Entertainment")|20|Seven Seas Entertainment|📖|
+|Jan 12|[Saving a Weapon Shop from Bankruptcy after the Demon King's Defeat](https://sevenseasentertainment.com/books/saving-a-weapon-shop-from-bankruptcy-after-the-demon-kings-defeat-light-novel-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
 |Jan 12|[The Chef of the Adventurers' Tavern](https://yenpress.com/titles/9798855430165-the-chef-of-the-adventurers-tavern-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 12|[The Devil Princess](https://sevenseasentertainment.com/books/the-devil-princess-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|📖|
 |Jan 12|[The Holy Grail of Eris](https://yenpress.com/titles/9798855436266-the-holy-grail-of-eris-vol-6-light-novel "Yen Press")|6|Yen Press|🖥️📖|
 |Jan 12|[The Misfit of Demon King Academy](https://yenpress.com/titles/9781975391096-the-misfit-of-demon-king-academy-vol-9-light-novel "J-Novel Club")|9|J-Novel Club|📖|
 |Jan 12|[The Unimplemented Overlords Have Joined the Party!](https://yenpress.com/titles/9798855405361-the-unimplemented-overlords-have-joined-the-party-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Jan 12|[The Vexations of a Shut-In Vampire Princess](https://yenpress.com/titles/9798855406566-the-vexations-of-a-shut-in-vampire-princess-vol-12-light-novel "Yen Press")|12|Yen Press|🖥️📖|
+|Jan 12|[The Weakest Tamer Began a Journey to Pick Up Trash](https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-14/ "Seven Seas Entertainment")|14|Seven Seas Entertainment|📖|
 |Jan 12|[The Weakling Who Died a Million Times](https://yenpress.com/titles/9798855436303-the-weakling-who-died-a-million-times-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 12|[To Sir, Without Love: I'm Divorcing You](https://yenpress.com/titles/9798855411942-to-sir-without-love-i-m-divorcing-you-ii-part-2-light-novel "Yen Press")|2.2|Yen Press|🖥️📖|
 |Jan 12|[To the Monster I Love](https://yenpress.com/titles/9798855427950-to-the-monster-i-love-vol-3-novel "Yen Press")|3|Yen Press|🖥️📖|
@@ -336,7 +336,6 @@
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |Mar 02|[DUNGEON DIVE: Aim for the Deepest Level](https://j-novel.club/series/dungeon-dive-aim-for-the-deepest-level#volume-14 "J-Novel Club")|14|J-Novel Club|🖥️|
-|Mar 02|[Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://sevenseasentertainment.com/books/easygoing-territory-defense-by-the-optimistic-lord-production-magic-turns-a-nameless-village-into-the-strongest-fortified-city-light-novel-vol-9/ "Seven Seas Entertainment")|9|Seven Seas Entertainment|📖|
 |Mar 04|[Knight's & Magic](https://j-novel.club/series/knight-s-magic#volume-11 "J-Novel Club")|11|J-Novel Club|🖥️|
 |Mar 04|[Reborn as an Assassin's Apprentice](https://sevenseasentertainment.com/books/reborn-as-an-assassins-apprentice-light-novel-vol-3-ebook/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|🖥️|
 |Mar 04|[Tearmoon Empire Short Story Collection](https://j-novel.club/series/tearmoon-empire#volume-20 "J-Novel Club")|2|J-Novel Club|🖥️|
@@ -435,6 +434,7 @@
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |May 02|[The Merchant Heiress is Unstoppable with the Power of Money](https://hanashi.media/ebooks/the-merchant-heiress-is-unstoppable-with-the-power-of-money-vol-1 "Hanashi Media")|1|Hanashi Media|🖥️|
+|May 04|[Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://sevenseasentertainment.com/books/easygoing-territory-defense-by-the-optimistic-lord-production-magic-turns-a-nameless-village-into-the-strongest-fortified-city-light-novel-vol-9/ "Seven Seas Entertainment")|9|Seven Seas Entertainment|📖|
 |May 11|[Alya Sometimes Hides Her Feelings in Russian](https://yenpress.com/titles/9798855447859-alya-sometimes-hides-her-feelings-in-russian-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
 |May 11|[An Archdemon's Dilemma: How to Love Your Elf Bride](https://yenpress.com/titles/9781718357204-an-archdemon-s-dilemma-how-to-love-your-elf-bride-volume-21-light-novel "J-Novel Club")|21|J-Novel Club|📖|
 |May 11|[Betrothed to My Sister's Ex](https://sevenseasentertainment.com/books/betrothed-to-my-sisters-ex-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
