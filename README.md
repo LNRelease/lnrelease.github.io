@@ -435,8 +435,11 @@
 |:---:|---|:---:|---|:---:|
 |May 02|[The Merchant Heiress is Unstoppable with the Power of Money](https://hanashi.media/ebooks/the-merchant-heiress-is-unstoppable-with-the-power-of-money-vol-1 "Hanashi Media")|1|Hanashi Media|🖥️|
 |May 04|[Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://sevenseasentertainment.com/books/easygoing-territory-defense-by-the-optimistic-lord-production-magic-turns-a-nameless-village-into-the-strongest-fortified-city-light-novel-vol-9/ "Seven Seas Entertainment")|9|Seven Seas Entertainment|📖|
+|May 10|[An Archdemon's Dilemma: How to Love Your Elf Bride](https://j-novel.club/series/an-archdemon-s-dilemma-how-to-love-your-slave-elf-bride#volume-7 "J-Novel Club")|7-9|J-Novel Club|📖|
+|May 10|[An Archdemon's Dilemma: How to Love Your Elf Bride](https://j-novel.club/series/an-archdemon-s-dilemma-how-to-love-your-slave-elf-bride#volume-21 "J-Novel Club")|21|J-Novel Club|📖|
+|May 10|[From Villainess to Healer](https://j-novel.club/series/from-villainess-to-healer#volume-6 "J-Novel Club")|6|J-Novel Club|📖|
+|May 10|[Infinite Dendrogram](https://j-novel.club/series/infinite-dendrogram#volume-23 "J-Novel Club")|23|J-Novel Club|📖|
 |May 11|[Alya Sometimes Hides Her Feelings in Russian](https://yenpress.com/titles/9798855447859-alya-sometimes-hides-her-feelings-in-russian-vol-10 "Yen Press")|10|Yen Press|🖥️📖|
-|May 11|[An Archdemon's Dilemma: How to Love Your Elf Bride](https://yenpress.com/titles/9781718357204-an-archdemon-s-dilemma-how-to-love-your-elf-bride-volume-21-light-novel "J-Novel Club")|21|J-Novel Club|📖|
 |May 11|[Betrothed to My Sister's Ex](https://sevenseasentertainment.com/books/betrothed-to-my-sisters-ex-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
 |May 11|[Black Summoner](https://yenpress.com/titles/9781975392352-black-summoner-vol-9-light-novel "J-Novel Club")|9|J-Novel Club|📖|
 |May 11|[Bride of the Barrier Master](https://yenpress.com/titles/9798855445350-bride-of-the-barrier-master-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
@@ -445,7 +448,6 @@
 |May 11|[Fate/strange Fake](https://yenpress.com/titles/9798855440959-fate-strange-fake-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 11|[Four Child Life](https://yenpress.com/titles/9798855404074-four-child-life-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |May 11|[I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too](https://yenpress.com/titles/9798855449723-i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-vol-9-light-novel "Yen Press")|9|Yen Press|🖥️📖|
-|May 11|[Infinite Dendrogram](https://yenpress.com/titles/9781718355224-infinite-dendrogram-volume-23-light-novel "J-Novel Club")|23|J-Novel Club|📖|
 |May 11|[Kino's Journey](https://yenpress.com/titles/9798855443295-kino-s-journey-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 11|[[Oshi No Ko] Étude for Two](https://yenpress.com/titles/9798855441284-oshi-no-ko-etude-for-two "Yen Press")|1|Yen Press|🖥️📖|
 |May 11|[Playing Death Games to Put Food on the Table](https://yenpress.com/titles/9798855437713-playing-death-games-to-put-food-on-the-table-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
@@ -460,10 +462,10 @@
 |May 18|[Loner Life in Another World](https://sevenseasentertainment.com/books/loner-life-in-another-world-light-novel-vol-16/ "Seven Seas Entertainment")|16|Seven Seas Entertainment|🖥️📖|
 |May 18|[Villager A Wants to Save the Villainess No Matter What!](https://sevenseasentertainment.com/books/villager-a-wants-to-save-the-villainess-no-matter-what-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |May 20|[I Reincarnated as the “Villain” Commander of an Order of Knights](https://sevenseasentertainment.com/books/i-reincarnated-as-the-villain-commander-of-an-order-of-knights-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
-|May 25|[A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://yenpress.com/titles/9781718386716-a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires-volume-4-light-novel "J-Novel Club")|4|J-Novel Club|📖|
+|May 24|[A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://j-novel.club/series/a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires#volume-4 "J-Novel Club")|4|J-Novel Club|📖|
+|May 24|[D-Genesis](https://j-novel.club/series/d-genesis#volume-2 "J-Novel Club")|2|J-Novel Club|📖|
+|May 24|[Min-Maxing My TRPG Build in Another World](https://j-novel.club/series/min-maxing-my-trpg-build-in-another-world#volume-4 "J-Novel Club")|4.1|J-Novel Club|📖|
 |May 25|[Chronicles of an Aristocrat Reborn in Another World](https://sevenseasentertainment.com/books/chronicles-of-an-aristocrat-reborn-in-another-world-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
-|May 25|[D-Genesis: Three Years after the Dungeons Appeared](https://yenpress.com/titles/9781718329317-d-genesis-three-years-after-the-dungeons-appeared-volume-2-light-novel "J-Novel Club")|2|J-Novel Club|📖|
-|May 25|[Min-Maxing My TRPG Build in Another World](https://yenpress.com/titles/9781718323988-min-maxing-my-trpg-build-in-another-world-volume-4-canto-i-light-novel "J-Novel Club")|4.1|J-Novel Club|📖|
 |May 25|[The Most Heretical Last Boss Queen: From Villainess to Savior](https://sevenseasentertainment.com/books/the-most-heretical-last-boss-queen-from-villainess-to-savior-light-novel-vol-12/ "Seven Seas Entertainment")|12|Seven Seas Entertainment|🖥️📖|
 |May 27|[A Serious Error in Chihaya-chan's Reputation](https://sevenseasentertainment.com/books/a-serious-error-in-chihaya-chans-reputation-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 
