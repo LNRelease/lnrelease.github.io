@@ -29,6 +29,8 @@ def read(attributes: dict[str, str], serieskey: str, publisher: str) -> Info:
 def parse(session: Session, series: Series | dict[int, Series], publisher: str, link: str) -> tuple[Series, set[Info]] | None:
     info = set()
     page = session.get(link, params={'see-all': 'other-books-in-book-series'})
+    if page.status_code == 404:
+        return None
     soup = BeautifulSoup(page.content, 'lxml')
     data = json.loads(soup.select_one('#shoebox-media-api-cache-amp-books').text)
     jsn = json.loads(list(data.values())[0])
