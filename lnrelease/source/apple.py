@@ -67,8 +67,8 @@ def scrape_full(series: set[Series], info: set[Info]) -> tuple[set[Series], set[
                 lst = [i for i in lst if i.format not in AUDIOBOOK]
                 if len(lst) <= 1 and not any('vol' in i.title.lower() for i in lst):
                     continue
-                res = parse(session, smap[key], lst[0].publisher, lst[0].link)
-                uids |= {get_id(i.link): i for i in res[1]}
+                if res := parse(session, smap[key], lst[0].publisher, lst[0].link):
+                    uids |= {get_id(i.link): i for i in res[1]}
             except Exception as e:
                 warnings.warn(f'({key}): {e}', RuntimeWarning)
 
