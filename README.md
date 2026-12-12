@@ -119,7 +119,6 @@
 |Jan 12|[Let's Begin, a Battle Without the Hero](https://yenpress.com/titles/9798855440102-let-s-begin-a-battle-without-the-hero "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 12|[Reborn to Master the Blade: From Hero-King to Extraordinary Squire](https://yenpress.com/titles/9798855447422-reborn-to-master-the-blade-from-hero-king-to-extraordinary-squire-vol-10-light-novel "J-Novel Club")|10|J-Novel Club|📖|
 |Jan 12|[Reincarnated as a Dragon Hatchling](https://sevenseasentertainment.com/books/reincarnated-as-a-dragon-hatchling-light-novel-vol-15/ "Seven Seas Entertainment")|15|Seven Seas Entertainment|🖥️📖|
-|Jan 12|[Reincarnated as a Sword](https://sevenseasentertainment.com/books/reincarnated-as-a-sword-light-novel-vol-20/ "Seven Seas Entertainment")|20|Seven Seas Entertainment|📖|
 |Jan 12|[Saving a Weapon Shop from Bankruptcy after the Demon King's Defeat](https://sevenseasentertainment.com/books/saving-a-weapon-shop-from-bankruptcy-after-the-demon-kings-defeat-light-novel-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
 |Jan 12|[The Chef of the Adventurers' Tavern](https://yenpress.com/titles/9798855430165-the-chef-of-the-adventurers-tavern-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 12|[The Devil Princess](https://sevenseasentertainment.com/books/the-devil-princess-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|📖|
@@ -127,7 +126,6 @@
 |Jan 12|[The Misfit of Demon King Academy](https://yenpress.com/titles/9781975391096-the-misfit-of-demon-king-academy-vol-9-light-novel "J-Novel Club")|9|J-Novel Club|📖|
 |Jan 12|[The Unimplemented Overlords Have Joined the Party!](https://yenpress.com/titles/9798855405361-the-unimplemented-overlords-have-joined-the-party-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |Jan 12|[The Vexations of a Shut-In Vampire Princess](https://yenpress.com/titles/9798855406566-the-vexations-of-a-shut-in-vampire-princess-vol-12-light-novel "Yen Press")|12|Yen Press|🖥️📖|
-|Jan 12|[The Weakest Tamer Began a Journey to Pick Up Trash](https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-14/ "Seven Seas Entertainment")|14|Seven Seas Entertainment|📖|
 |Jan 12|[The Weakling Who Died a Million Times](https://yenpress.com/titles/9798855436303-the-weakling-who-died-a-million-times-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jan 12|[To Sir, Without Love: I'm Divorcing You](https://yenpress.com/titles/9798855411942-to-sir-without-love-i-m-divorcing-you-ii-part-2-light-novel "Yen Press")|2.2|Yen Press|🖥️📖|
 |Jan 12|[To the Monster I Love](https://yenpress.com/titles/9798855427950-to-the-monster-i-love-vol-3-novel "Yen Press")|3|Yen Press|🖥️📖|
@@ -137,8 +135,10 @@
 |Jan 16|[The Capital's One-Man Golem Master Got Kicked Out!? Now Free, I'm Traveling the World with My Beautiful Heroine Disciples to Build the Ultimate Golem! Don't Ask Me to Come Back. I'm Done!](https://hanashi.media/ebooks/the-capitals-one-man-golem-master-got-kicked-out-vol-2 "Hanashi Media")|2|Hanashi Media|🖥️|
 |Jan 19|[Chronicles of an Aristocrat Reborn in Another World](https://sevenseasentertainment.com/books/chronicles-of-an-aristocrat-reborn-in-another-world-light-novel-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|📖|
 |Jan 19|[Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://sevenseasentertainment.com/books/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-light-novel-vol-17/ "Seven Seas Entertainment")|17|Seven Seas Entertainment|📖|
+|Jan 19|[Reincarnated as a Sword](https://sevenseasentertainment.com/books/reincarnated-as-a-sword-light-novel-vol-20/ "Seven Seas Entertainment")|20|Seven Seas Entertainment|📖|
 |Jan 19|[Reincarnated Into a Game as the Hero's Friend: Running the Kingdom Behind the Scenes](https://sevenseasentertainment.com/books/reincarnated-into-a-game-as-the-heros-friend-running-the-kingdom-behind-the-scenes-light-novel-vol-7-part-2/ "Seven Seas Entertainment")|7.2|Seven Seas Entertainment|📖|
 |Jan 19|[She Professed Herself Pupil of the Wise Man](https://sevenseasentertainment.com/books/she-professed-herself-pupil-of-the-wise-man-light-novel-vol-18/ "Seven Seas Entertainment")|18|Seven Seas Entertainment|📖|
+|Jan 19|[The Weakest Tamer Began a Journey to Pick Up Trash](https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-14/ "Seven Seas Entertainment")|14|Seven Seas Entertainment|📖|
 |Jan 20|[The Bladesmith's Enchanted Weapons](https://j-novel.club/series/the-bladesmith-s-enchanted-weapons#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Jan 21|[A Serious Error in Chihaya-chan's Reputation](https://sevenseasentertainment.com/books/a-serious-error-in-chihaya-chans-reputation-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Jan 21|[I Got Married to the Girl I Hate Most in Class](https://sevenseasentertainment.com/books/i-got-married-to-the-girl-i-hate-most-in-class-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️|
@@ -296,11 +296,13 @@
 
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
+|Apr 02|[The Tiny Witch from the Deep Woods](https://j-novel.club/series/the-tiny-witch-from-the-deep-woods#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Apr 08|[I'm Running for Crown Princess, but All I Want is a Steady Paycheck!](https://sevenseasentertainment.com/books/im-running-for-crown-princess-but-all-i-want-is-a-steady-paycheck-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |Apr 09|[Welcome to Your New Workplace](https://hanashi.media/ebooks/welcome-to-your-new-workplace-vol-1 "Hanashi Media")|1|Hanashi Media|🖥️|
 |Apr 12|[Campfire Cooking in Another World with My Absurd Skill](https://j-novel.club/series/campfire-cooking-in-another-world-with-my-absurd-skill#volume-15 "J-Novel Club")|15-16|J-Novel Club|📖|
 |Apr 12|[Chivalry of a Failed Knight](https://j-novel.club/series/chivalry-of-a-failed-knight#volume-1 "J-Novel Club")|1-3|J-Novel Club|📖|
 |Apr 12|[From Villainess to Healer](https://j-novel.club/series/from-villainess-to-healer#volume-5 "J-Novel Club")|5|J-Novel Club|📖|
+|Apr 12|[Looks like a Job for a Maid! The Tales of a Dismissed Supermaid](https://j-novel.club/series/looks-like-a-job-for-a-maid-the-tales-of-a-dismissed-supermaid#volume-6 "J-Novel Club")|6|J-Novel Club|🖥️|
 |Apr 12|[My Next Life as a Villainess: All Routes Lead to Doom!](https://j-novel.club/series/my-next-life-as-a-villainess-all-routes-lead-to-doom#volume-15 "J-Novel Club")|15|J-Novel Club|📖|
 |Apr 12|[Proud to Be the Villainess](https://j-novel.club/series/proud-to-be-the-villainess#volume-4 "J-Novel Club")|4|J-Novel Club|🖥️|
 |Apr 12|[Tearmoon Empire Short Story Collection](https://j-novel.club/series/tearmoon-empire#volume-19 "J-Novel Club")|1|J-Novel Club|📖|
@@ -333,6 +335,7 @@
 |Apr 26|[Pens Down, Swords Up: Throw Your Studies to the Wind](https://j-novel.club/series/pens-down-swords-up#volume-1 "J-Novel Club")|1|J-Novel Club|📖|
 |Apr 26|[Rebuild World](https://j-novel.club/series/rebuild-world#volume-1 "J-Novel Club")|1.1|J-Novel Club|📖|
 |Apr 26|[The Water Magician: Arc 1](https://j-novel.club/series/the-water-magician#volume-6 "J-Novel Club")|6|J-Novel Club|📖|
+|Apr 27|[Isekai Tensei: Recruited to Another World](https://j-novel.club/series/isekai-tensei-recruited-to-another-world#volume-16 "J-Novel Club")|16|J-Novel Club|🖥️|
 |Apr 27|[The Suspects of Necromancy](https://sevenseasentertainment.com/books/the-suspects-of-necromancy-light-novel/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 
 ### May
@@ -351,16 +354,16 @@
 |May 11|[Bride of the Barrier Master](https://yenpress.com/titles/9798855445350-bride-of-the-barrier-master-vol-6 "Yen Press")|6|Yen Press|🖥️📖|
 |May 11|[Buying a Classmate Once a Week](https://yenpress.com/titles/9798855431100-buying-a-classmate-once-a-week-vol-3-light-novel "Yen Press")|3|Yen Press|🖥️📖|
 |May 11|['Cause I'm Freedom!](https://yenpress.com/titles/9798855447361-cause-i-m-freedom-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
+|May 11|[Therefore, First Love Was Proven](https://yenpress.com/titles/9798855440645-therefore-first-love-was-proven "Yen Press")|1|Yen Press|🖥️📖|
 |May 11|[Fate/strange Fake](https://yenpress.com/titles/9798855440959-fate-strange-fake-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 11|[Four Child Life](https://yenpress.com/titles/9798855404074-four-child-life-vol-4 "Yen Press")|4|Yen Press|🖥️📖|
 |May 11|[I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too](https://yenpress.com/titles/9798855449723-i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-vol-9-light-novel "Yen Press")|9|Yen Press|🖥️📖|
 |May 11|[Kino's Journey](https://yenpress.com/titles/9798855443295-kino-s-journey-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
-|May 11|[[Oshi No Ko] Étude for Two](https://yenpress.com/titles/9798855441284-oshi-no-ko-etude-for-two "Yen Press")|1|Yen Press|🖥️📖|
+|May 11|[[Oshi No Ko] Étude for Two](https://yenpress.com/titles/9798855441284-oshi-no-ko-etude-for-two-light-novel "Yen Press")|2|Yen Press|🖥️📖|
 |May 11|[Playing Death Games to Put Food on the Table](https://yenpress.com/titles/9798855437713-playing-death-games-to-put-food-on-the-table-vol-7 "Yen Press")|7|Yen Press|🖥️📖|
 |May 11|[She Professed Herself Pupil of the Wise Man](https://sevenseasentertainment.com/books/she-professed-herself-pupil-of-the-wise-man-light-novel-vol-19/ "Seven Seas Entertainment")|19|Seven Seas Entertainment|🖥️📖|
 |May 11|[The Chef of the Adventurers' Tavern](https://yenpress.com/titles/9798855430189-the-chef-of-the-adventurers-tavern-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |May 11|[The Other World's Books Depend on the Bean Counter](https://yenpress.com/titles/9798855447828-the-other-world-s-books-depend-on-the-bean-counter-vol-4-light-novel "Yen Press")|4|Yen Press|🖥️📖|
-|May 11|[Therefore, First Love Was Proven](https://yenpress.com/titles/9798855440645-therefore-first-love-was-proven-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |May 11|[Trapped in a Dating Sim: Otome Games Are Tough For Us, Too!](https://sevenseasentertainment.com/books/trapped-in-a-dating-sim-otome-games-are-tough-for-us-too-light-novel-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|🖥️📖|
 |May 13|[Predator Witches](https://sevenseasentertainment.com/books/predator-witches-light-novel-vol-3-ebook/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|🖥️|
 |May 18|[Gear × Magic: Reincarnated as an Engineer, I'll Save the Villainous Princess](https://sevenseasentertainment.com/books/gear-x-magic-reincarnated-as-an-engineer-ill-save-the-villainous-princess-light-novel-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
@@ -407,13 +410,18 @@
 |Jul 01|[Al the Adventurer: That Magic Shouldn't Work!](https://sevenseasentertainment.com/books/al-the-adventurer-that-magic-shouldnt-work-light-novel-vol-4-ebook/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|🖥️|
 |Jul 06|[Mushoku Tensei: Jobless Reincarnation](https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-deluxe-edition-3-light-novel-vol-7-9-hardcover-omnibus/ "Seven Seas Entertainment")|7-9|Seven Seas Entertainment|📖|
 |Jul 06|[Mushoku Tensei: Redundant Reincarnation](https://sevenseasentertainment.com/books/mushoku-tensei-redundant-reincarnation-light-novel-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|🖥️📖|
-|Jul 20|[7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!](https://sevenseasentertainment.com/books/7th-time-loop-the-villainess-enjoys-a-carefree-life-married-to-her-worst-enemy-light-novel-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|🖥️📖|
 
 ### August
 
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |Aug 24|[ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!](https://sevenseasentertainment.com/books/roll-over-and-die-i-will-fight-for-an-ordinary-life-with-my-love-and-cursed-sword-light-novel-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|🖥️📖|
+
+### September
+
+|Date|Series|Volume|Publisher|Type|
+|:---:|---|:---:|---|:---:|
+|Sep 07|[7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!](https://sevenseasentertainment.com/books/7th-time-loop-the-villainess-enjoys-a-carefree-life-married-to-her-worst-enemy-light-novel-vol-7/ "Seven Seas Entertainment")|7|Seven Seas Entertainment|🖥️📖|
 
 ### December
 
