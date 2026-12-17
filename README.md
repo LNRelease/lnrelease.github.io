@@ -98,6 +98,7 @@
 |Jan 04|[Black Summoner](https://j-novel.club/series/black-summoner#volume-23 "J-Novel Club")|23|J-Novel Club|🖥️|
 |Jan 04|[Flung into a New World? Time to Lift the 200-Year Curse!](https://j-novel.club/series/flung-into-a-new-world-time-to-lift-the-200-year-curse#volume-6 "J-Novel Club")|6|J-Novel Club|🖥️|
 |Jan 05|[You Were Experienced, I Was Not: Our Dating Story](https://j-novel.club/series/you-were-experienced-i-was-not-our-dating-story#volume-10 "J-Novel Club")|10|J-Novel Club|🖥️|
+|Jan 07|[Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!](https://sevenseasentertainment.com/books/heroine-saint-no-im-an-all-works-maid-and-proud-of-it-light-novel-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|🖥️|
 |Jan 07|[I Became a Necromancer After Beating Up My Angel Guide and Accidentally Triggered the Apocalypse](https://sevenseasentertainment.com/books/i-became-a-necromancer-after-beating-up-my-angel-guide-and-accidentally-triggered-the-apocalypse-light-novel-vol-1/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Jan 07|[Predator Witches](https://sevenseasentertainment.com/books/predator-witches-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |Jan 07|[Villager A Wants to Save the Villainess No Matter What!](https://sevenseasentertainment.com/books/villager-a-wants-to-save-the-villainess-no-matter-what-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
@@ -184,6 +185,7 @@
 |Feb 04|[In Another World with My Cat: A Software Engineer Uses Code to Master Magic and Build a Territory](https://sevenseasentertainment.com/books/in-another-world-with-my-cat-a-software-engineer-uses-code-to-master-magic-and-build-a-territory-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Feb 04|[Mirror, Mirror on the Wall](https://j-novel.club/series/mirror-mirror-on-the-wall#volume-2 "J-Novel Club")|2|J-Novel Club|🖥️|
 |Feb 04|[Miss Medic's Diary at War](https://j-novel.club/series/miss-medic-s-diary-at-war#volume-4 "J-Novel Club")|4|J-Novel Club|🖥️|
+|Feb 04|[The Too-Perfect Saint: Tossed Aside by My Fiancé and Sold to Another Kingdom](https://sevenseasentertainment.com/books/the-too-perfect-saint-tossed-aside-by-my-fiance-and-sold-to-another-kingdom-light-novel-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|🖥️|
 |Feb 05|[My Leisure Logbook: A Taste of Isekai with the Goddess](https://j-novel.club/series/my-leisure-logbook-a-taste-of-isekai-with-the-goddess#volume-1 "J-Novel Club")|1|J-Novel Club|🖥️|
 |Feb 07|[Living It Up in Another World Until I Get Bored](https://hanashi.media/ebooks/living-it-up-in-another-world-until-i-get-bored-vol-2 "Hanashi Media")|2|Hanashi Media|🖥️|
 |Feb 07|[The Breeding Man Takes on the Sengoku Era](https://hanashi.media/ebooks/the-breeding-man-takes-on-the-sengoku-era-vol-1 "Hanashi Media")|1|Hanashi Media|🖥️|
@@ -227,7 +229,7 @@
 |Feb 18|[The Faceless Mercenary Wants to Settle Down: Homestead at the Edge of the Galaxy](https://sevenseasentertainment.com/books/the-faceless-mercenary-wants-to-settle-down-homestead-at-the-edge-of-the-galaxy-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |Feb 21|[It Was Supposed to Be My Second Life, but It Turned Out to Be My Third So I'll Change History with Knowledge and Reform](https://hanashi.media/ebooks/it-was-supposed-to-be-my-second-life-but-it-turned-out-to-be-my-third-so-ill-change-history-with-knowledge-and-reform-vol-2 "Hanashi Media")|2|Hanashi Media|🖥️|
 |Feb 21|[Re:Monster](https://hanashi.media/ebooks/remonster-vol-6 "Hanashi Media")|6|Hanashi Media|🖥️|
-|Feb 23|[Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!](https://sevenseasentertainment.com/books/heroine-saint-no-im-an-all-works-maid-and-proud-of-it-light-novel-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|🖥️📖|
+|Feb 23|[Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!](https://sevenseasentertainment.com/books/heroine-saint-no-im-an-all-works-maid-and-proud-of-it-light-novel-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|📖|
 |Feb 23|[Private Tutor to the Duke's Daughter](https://j-novel.club/series/private-tutor-to-the-duke-s-daughter#volume-23 "J-Novel Club")|22|J-Novel Club|🖥️|
 |Feb 25|[Goetia Shock](https://sevenseasentertainment.com/books/goetia-shock-vol-1-cyberdetective-alicia-arkwright-and-the-ink-painted-nightmare-part-1-light-novel-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Feb 26|[I Parry Everything](https://j-novel.club/series/i-parry-everything#volume-12 "J-Novel Club")|12|J-Novel Club|🖥️|
@@ -255,6 +257,7 @@
 |Mar 09|[Hell Is Dark with No Flowers](https://yenpress.com/titles/9781975379483-hell-is-dark-with-no-flowers-vol-6-light-novel "Yen Press")|6|Yen Press|🖥️📖|
 |Mar 09|[I Got Married to the Girl I Hate Most in Class](https://sevenseasentertainment.com/books/i-got-married-to-the-girl-i-hate-most-in-class-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|📖|
 |Mar 09|[Is It Wrong to Try to Pick Up Girls in a Dungeon?](https://yenpress.com/titles/9798855444698-is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-vol-21-light-novel "Yen Press")|21|Yen Press|🖥️📖|
+|Mar 09|[Kafka's Journey](https://yenpress.com/titles/9798855439977-kafka-s-journey "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 09|[My Instant Death Ability Is So Overpowered, No One in This Other World Stands a Chance Against Me!](https://yenpress.com/titles/9781975374037-my-instant-death-ability-is-so-overpowered-no-one-in-this-other-world-stands-a-chance-against-me-vol-13-light-novel "J-Novel Club")|13|J-Novel Club|📖|
 |Mar 09|[Oh Boy, Was I Wrong About Her](https://yenpress.com/titles/9798855443783-oh-boy-was-i-wrong-about-her-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Mar 09|[Otherside Picnic](https://j-novel.club/series/otherside-picnic#volume-9 "J-Novel Club")|9-10|J-Novel Club|📖|
@@ -266,11 +269,12 @@
 |Mar 09|[The Bubble Love of the Mermaid](https://yenpress.com/titles/9798855446333-the-bubble-love-of-the-mermaid-vol-2-light-novel "Yen Press")|2|Yen Press|🖥️📖|
 |Mar 09|[The Eminence in Shadow](https://yenpress.com/titles/9798855447224-the-eminence-in-shadow-vol-7-light-novel "Yen Press")|7|Yen Press|🖥️📖|
 |Mar 09|[The Returned Tyrant Princess Rewrites Her Dark Past](https://yenpress.com/titles/9798855423723-the-returned-tyrant-princess-rewrites-her-dark-past-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
-|Mar 09|[The Too-Perfect Saint: Tossed Aside by My Fiancé and Sold to Another Kingdom](https://sevenseasentertainment.com/books/the-too-perfect-saint-tossed-aside-by-my-fiance-and-sold-to-another-kingdom-light-novel-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|🖥️📖|
+|Mar 09|[The Too-Perfect Saint: Tossed Aside by My Fiancé and Sold to Another Kingdom](https://sevenseasentertainment.com/books/the-too-perfect-saint-tossed-aside-by-my-fiance-and-sold-to-another-kingdom-light-novel-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|📖|
 |Mar 09|[Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court](https://sevenseasentertainment.com/books/though-i-am-an-inept-villainess-tale-of-the-butterfly-rat-body-swap-in-the-maiden-court-light-novel-vol-12/ "Seven Seas Entertainment")|12|Seven Seas Entertainment|📖|
 |Mar 09|[Valkyrie Bullet](https://yenpress.com/titles/9798855447392-valkyrie-bullet-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |Mar 10|[Grinding My Way to a Happy Ending: If Only My OP Big Bro Didn't Make Things So (Sister) Complex!](https://j-novel.club/series/grinding-my-way-to-a-happy-ending-if-only-my-op-big-bro-didn-t-make-things-so-sister-complex#volume-2 "J-Novel Club")|2|J-Novel Club|🖥️|
 |Mar 10|[Let This Grieving Soul Retire](https://j-novel.club/series/let-this-grieving-soul-retire#volume-12 "J-Novel Club")|12|J-Novel Club|🖥️|
+|Mar 15|[In Another World with Household Spells](https://j-novel.club/series/in-another-world-with-household-spells#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Mar 16|[Backstabbed in a Backwater Dungeon: My Trusted Companions Tried to Kill Me, But Thanks to the Gift of an Unlimited Gacha I Got LVL 9999 Friends and Am Out For Revenge on My Former Party Members and the World](https://j-novel.club/series/backstabbed-in-a-backwater-dungeon#volume-15 "J-Novel Club")|15|J-Novel Club|🖥️|
 |Mar 16|[My Girlfriend Cheated on Me, and Now My Flirty Underclassman Won't Leave Me Alone](https://sevenseasentertainment.com/books/my-girlfriend-cheated-on-me-and-now-my-flirty-underclassman-wont-leave-me-alone-light-novel-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|📖|
 |Mar 17|[After-School Dungeon Diver: Level Grinding in Another World](https://j-novel.club/series/after-school-dungeon-diver-level-grinding-in-another-world#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
@@ -324,7 +328,7 @@
 |Apr 13|[The Devil Princess](https://sevenseasentertainment.com/books/the-devil-princess-light-novel-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[The Girls Adrift Among the Stars](https://yenpress.com/titles/9798855441352-the-girls-adrift-among-the-stars-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 13|[The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://yenpress.com/titles/9798855422832-the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady-vol-10-novel "Yen Press")|10|Yen Press|🖥️📖|
-|Apr 13|[The Most Notorious “Talker” Runs the World's Greatest Clan](https://sevenseasentertainment.com/books/the-most-notorious-talker-runs-the-worlds-greatest-clan-light-novel-vol-5-ebook/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
+|Apr 13|[The Most Notorious "Talker" Runs the World's Greatest Clan](https://sevenseasentertainment.com/books/the-most-notorious-talker-runs-the-worlds-greatest-clan-light-novel-vol-5-ebook/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[The Only Thing I'd Do in a No-Boys-Allowed Game World](https://yenpress.com/titles/9798855443677-the-only-thing-i-d-do-in-a-no-boys-allowed-game-world-vol-5-novel "Yen Press")|5|Yen Press|🖥️📖|
 |Apr 13|[The Tale of a Little Alchemist Blessed by the Spirits](https://sevenseasentertainment.com/books/the-tale-of-a-little-alchemist-blessed-by-the-spirits-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[This Is the Wizard's Secret Weapon](https://yenpress.com/titles/9798855418934-this-is-the-wizard-s-secret-weapon-vol-3-light-novel "Yen Press")|3|Yen Press|🖥️📖|
@@ -366,6 +370,7 @@
 |May 11|[The Chef of the Adventurers' Tavern](https://yenpress.com/titles/9798855430189-the-chef-of-the-adventurers-tavern-vol-2 "Yen Press")|2|Yen Press|🖥️📖|
 |May 11|[The Other World's Books Depend on the Bean Counter](https://yenpress.com/titles/9798855447828-the-other-world-s-books-depend-on-the-bean-counter-vol-4-light-novel "Yen Press")|4|Yen Press|🖥️📖|
 |May 11|[Trapped in a Dating Sim: Otome Games Are Tough For Us, Too!](https://sevenseasentertainment.com/books/trapped-in-a-dating-sim-otome-games-are-tough-for-us-too-light-novel-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|🖥️📖|
+|May 11|[When You Died in August](https://yenpress.com/titles/9798855440164-when-you-died-in-august "Yen Press")|1|Yen Press|🖥️📖|
 |May 13|[Predator Witches](https://sevenseasentertainment.com/books/predator-witches-light-novel-vol-3-ebook/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|🖥️|
 |May 18|[Gear × Magic: Reincarnated as an Engineer, I'll Save the Villainous Princess](https://sevenseasentertainment.com/books/gear-x-magic-reincarnated-as-an-engineer-ill-save-the-villainous-princess-light-novel-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|📖|
 |May 18|[I'm the Evil Lord of an Intergalactic Empire!](https://sevenseasentertainment.com/books/im-the-evil-lord-of-an-intergalactic-empire-light-novel-vol-12/ "Seven Seas Entertainment")|12|Seven Seas Entertainment|🖥️📖|
