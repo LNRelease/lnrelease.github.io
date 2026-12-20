@@ -23,6 +23,7 @@ PUBLISHERS = {
     'GraphicAudio': 'Dark Horse',
     'Graphic Audio': 'Dark Horse',
     'Denshobato': '',
+    'Dokico': 'Dokico',
     'Hanashi Media': 'Hanashi Media',
     'Ivy Press': '',
     'Dreamscape Lore': 'J-Novel Club',
