@@ -56,6 +56,8 @@ def parse(session: Session, links: list[str], *,
           ) -> tuple[utils.Series, set[utils.Info]] | None:
     ean = next((v for k, v in parse_qsl(urlparse(links[0]).query) if k == 'ean'), '')
     page = session.get(links[0])
+    if page.status_code == 404:
+        return None
     parts = urlparse(page.url)
     jsn = json.loads(json.loads(SCRIPT.search(page.text).group('json')))
 
