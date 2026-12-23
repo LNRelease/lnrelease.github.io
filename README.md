@@ -99,6 +99,7 @@
 
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
+|Jan 01|[An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](https://j-novel.club/series/an-introvert-s-hookup-hiccups#volume-14 "J-Novel Club")|14|J-Novel Club|🖥️|
 |Jan 02|[Living It Up in Another World Until I Get Bored](https://hanashi.media/ebooks/living-it-up-in-another-world-until-i-get-bored-vol-1-a-thirty-something-nobodys-carefree-life "Hanashi Media")|1|Hanashi Media|🖥️|
 |Jan 04|[Black Summoner](https://j-novel.club/series/black-summoner#volume-23 "J-Novel Club")|23|J-Novel Club|🖥️|
 |Jan 04|[Flung into a New World? Time to Lift the 200-Year Curse!](https://j-novel.club/series/flung-into-a-new-world-time-to-lift-the-200-year-curse#volume-6 "J-Novel Club")|6|J-Novel Club|🖥️|
@@ -406,12 +407,29 @@
 |Jun 01|[Witch and Mercenary](https://sevenseasentertainment.com/books/witch-and-mercenary-light-novel-vol-8/ "Seven Seas Entertainment")|8|Seven Seas Entertainment|🖥️📖|
 |Jun 02|[The Villainess Speaks Not](https://j-novel.club/series/the-villainess-speaks-not#volume-4 "J-Novel Club")|4|J-Novel Club|🖥️|
 |Jun 03|[In Another World with My Cat: A Software Engineer Uses Code to Master Magic and Build a Territory](https://sevenseasentertainment.com/books/in-another-world-with-my-cat-a-software-engineer-uses-code-to-master-magic-and-build-a-territory-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
+|Jun 08|[Agents of the Four Seasons](https://yenpress.com/titles/9798855443639-agents-of-the-four-seasons-vol-8 "Yen Press")|8|Yen Press|🖥️📖|
+|Jun 08|[Date A Live](https://yenpress.com/titles/9781975372477-date-a-live-vol-18-light-novel "Yen Press")|18|Yen Press|🖥️📖|
+|Jun 08|[Days with My Stepsister](https://yenpress.com/titles/9798855408379-days-with-my-stepsister-vol-9-light-novel "Yen Press")|9|Yen Press|🖥️📖|
+|Jun 08|[Divine Incursions](https://yenpress.com/titles/9798855438697-divine-incursions-vol-3-light-novel "Yen Press")|3|Yen Press|🖥️📖|
+|Jun 08|[Gods' Games We Play](https://yenpress.com/titles/9798855453362-gods-games-we-play-vol-8-light-novel "Yen Press")|8|Yen Press|🖥️📖|
+|Jun 08|[Haibara's Teenage New Game+](https://yenpress.com/titles/9781718317925-haibara-s-teenage-new-game-volume-3-light-novel "J-Novel Club")|3|J-Novel Club|📖|
+|Jun 08|[High School DxD](https://yenpress.com/titles/9798855443653-high-school-dxd-vol-20-light-novel "Yen Press")|20|Yen Press|🖥️📖|
 |Jun 08|[I Became a Necromancer After Beating Up My Angel Guide and Accidentally Triggered the Apocalypse](https://sevenseasentertainment.com/books/i-became-a-necromancer-after-beating-up-my-angel-guide-and-accidentally-triggered-the-apocalypse-light-novel-vol-2/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️📖|
+|Jun 08|[I've Been Killing Slimes for 300 Years and Maxed Out My Level](https://yenpress.com/titles/9781975388812-i-ve-been-killing-slimes-for-300-years-and-maxed-out-my-level-vol-20 "Yen Press")|20|Yen Press|🖥️📖|
+|Jun 08|[Lord of Mysteries](https://yenpress.com/titles/9798855442021-lord-of-mysteries-vol-6 "Yen Press")|6|Yen Press|📖|
+|Jun 08|[My Happy Marriage](https://yenpress.com/titles/9798855452327-my-happy-marriage-vol-10-light-novel "Yen Press")|10|Yen Press|🖥️📖|
 |Jun 08|[My Status as an Assassin Obviously Exceeds the Hero's](https://sevenseasentertainment.com/books/my-status-as-an-assassin-obviously-exceeds-the-heros-light-novel-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|🖥️📖|
+|Jun 08|[Re:ZERO -Starting Life in Another World- Short Story Collection](https://yenpress.com/titles/9781975393342-re-starting-life-in-another-world-short-story-collection-vol-7-light-novel "Yen Press")|7|Yen Press|🖥️📖|
+|Jun 08|[Sentenced to Be a Hero](https://yenpress.com/titles/9798855449563-sentenced-to-be-a-hero-vol-7-light-novel "Yen Press")|7|Yen Press|🖥️📖|
+|Jun 08|[Tearmoon Empire](https://yenpress.com/titles/9781718374560-tearmoon-empire-volume-17-light-novel "J-Novel Club")|17|J-Novel Club|📖|
+|Jun 08|[The Detective Is Already Dead](https://yenpress.com/titles/9798855449587-the-detective-is-already-dead-vol-13 "Yen Press")|13|Yen Press|🖥️📖|
+|Jun 08|[The Last Song You Left Behind](https://yenpress.com/titles/9798855440928-the-last-song-you-left-behind "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 08|[There's No Freaking Way I'll Be Your Lover! Unless… Even More Stories to Love!](https://sevenseasentertainment.com/books/theres-no-freaking-way-ill-be-your-lover-unless-even-more-stories-to-love-light-novel/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
+|Jun 08|[This Is the End Stagnation Committee](https://yenpress.com/titles/9798855443981-this-is-the-end-stagnation-committee-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Jun 10|[Min-Maxing My TRPG Build in Another World](https://j-novel.club/series/min-maxing-my-trpg-build-in-another-world#volume-14 "J-Novel Club")|11.2|J-Novel Club|🖥️|
 |Jun 17|[My House Cat Became the World's Strongest?!](https://sevenseasentertainment.com/books/my-house-cat-became-the-worlds-strongest-light-novel-vol-1-ebook/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️|
 |Jun 22|[Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://sevenseasentertainment.com/books/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-light-novel-vol-18/ "Seven Seas Entertainment")|18|Seven Seas Entertainment|🖥️📖|
+|Jun 22|[Rebuild World](https://yenpress.com/titles/9781718317291-rebuild-world-volume-1-part-2-light-novel "J-Novel Club")|1.2|J-Novel Club|📖|
 |Jun 24|[Goetia Shock](https://sevenseasentertainment.com/books/goetia-shock-vol-2-cyberdetective-alicia-arkwright-and-the-ink-painted-nightmare-part-2-light-novel-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
 |Jun 24|[Reborn as an Aristocratic Scoundrel, I Broke the Game and Mastered Magic Beyond Limits!](https://sevenseasentertainment.com/books/reborn-as-an-aristocratic-scoundrel-i-broke-the-game-and-mastered-magic-beyond-limits-light-novel-vol-3-ebook/ "Seven Seas Entertainment")|3|Seven Seas Entertainment|🖥️|
 |Jun 25|[Finding My Way to (You) in This MMO World](https://j-novel.club/series/finding-my-way-to-you-in-this-mmo-world#volume-3 "J-Novel Club")|3|J-Novel Club|🖥️|
