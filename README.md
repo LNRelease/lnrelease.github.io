@@ -351,6 +351,7 @@
 |Apr 26|[Rebuild World](https://j-novel.club/series/rebuild-world#volume-1 "J-Novel Club")|1.1|J-Novel Club|📖|
 |Apr 26|[The Water Magician: Arc 1](https://j-novel.club/series/the-water-magician#volume-6 "J-Novel Club")|6|J-Novel Club|📖|
 |Apr 27|[Isekai Tensei: Recruited to Another World](https://j-novel.club/series/isekai-tensei-recruited-to-another-world#volume-16 "J-Novel Club")|16|J-Novel Club|🖥️|
+|Apr 27|[JoJo's Bizarre Adventure: Over Heaven](https://www.viz.com/manga-books/novel/jojo-s-bizarre-adventure-over-heaven/product/9254/hardcover "VIZ Media")|1|VIZ Media|🖥️📖|
 |Apr 27|[The Suspects of Necromancy](https://sevenseasentertainment.com/books/the-suspects-of-necromancy-light-novel/ "Seven Seas Entertainment")|1|Seven Seas Entertainment|🖥️📖|
 
 ### May
