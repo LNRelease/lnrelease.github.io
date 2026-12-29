@@ -282,6 +282,7 @@
 |Mar 15|[In Another World with Household Spells](https://j-novel.club/series/in-another-world-with-household-spells#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Mar 16|[Backstabbed in a Backwater Dungeon: My Trusted Companions Tried to Kill Me, But Thanks to the Gift of an Unlimited Gacha I Got LVL 9999 Friends and Am Out For Revenge on My Former Party Members and the World](https://j-novel.club/series/backstabbed-in-a-backwater-dungeon#volume-15 "J-Novel Club")|15|J-Novel Club|🖥️|
 |Mar 16|[My Girlfriend Cheated on Me, and Now My Flirty Underclassman Won't Leave Me Alone](https://sevenseasentertainment.com/books/my-girlfriend-cheated-on-me-and-now-my-flirty-underclassman-wont-leave-me-alone-light-novel-vol-4/ "Seven Seas Entertainment")|4|Seven Seas Entertainment|📖|
+|Mar 16|[Reincarnated Onmyoji](https://hanashi.media/ebooks/reincarnated-onmyoji-vol-4 "Hanashi Media")|4|Hanashi Media|🖥️|
 |Mar 17|[After-School Dungeon Diver: Level Grinding in Another World](https://j-novel.club/series/after-school-dungeon-diver-level-grinding-in-another-world#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Mar 17|[The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://j-novel.club/series/the-diary-of-a-middle-aged-sage-s-carefree-life-in-another-world#volume-13 "J-Novel Club")|13|J-Novel Club|🖥️|
 |Mar 18|[Isekai Walking](https://j-novel.club/series/isekai-walking#volume-9 "J-Novel Club")|9|J-Novel Club|🖥️|
@@ -309,6 +310,7 @@
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
 |Apr 02|[I'm Just a Villager, So What?](https://hanashi.media/ebooks/im-just-a-villager-so-what-vol-7 "Hanashi Media")|7|Hanashi Media|🖥️|
+|Apr 02|[Reincarnated as a Poor Farmer in Another World](https://hanashi.media/ebooks/reincarnated-as-a-poor-farmer-in-another-world-vol-4 "Hanashi Media")|4|Hanashi Media|🖥️|
 |Apr 02|[The Tiny Witch from the Deep Woods](https://j-novel.club/series/the-tiny-witch-from-the-deep-woods#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Apr 06|[Disowned but Not Disheartened! Life Is Good with Overpowered Magic](https://j-novel.club/series/disowned-but-not-disheartened-life-is-good-with-overpowered-magic#volume-5 "J-Novel Club")|5|J-Novel Club|🖥️|
 |Apr 08|[I'm Running for Crown Princess, but All I Want is a Steady Paycheck!](https://sevenseasentertainment.com/books/im-running-for-crown-princess-but-all-i-want-is-a-steady-paycheck-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
