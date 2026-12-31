@@ -340,7 +340,7 @@
 |Apr 13|[The Devil Princess](https://sevenseasentertainment.com/books/the-devil-princess-light-novel-vol-6/ "Seven Seas Entertainment")|6|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[The Girls Adrift Among the Stars](https://yenpress.com/titles/9798855441352-the-girls-adrift-among-the-stars-vol-1 "Yen Press")|1|Yen Press|🖥️📖|
 |Apr 13|[The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://yenpress.com/titles/9798855422832-the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady-vol-10-novel "Yen Press")|10|Yen Press|🖥️📖|
-|Apr 13|[The Most Notorious "Talker" Runs the World's Greatest Clan](https://sevenseasentertainment.com/books/the-most-notorious-talker-runs-the-worlds-greatest-clan-light-novel-vol-5-ebook/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
+|Apr 13|[The Most Notorious “Talker” Runs the World's Greatest Clan](https://sevenseasentertainment.com/books/the-most-notorious-talker-runs-the-worlds-greatest-clan-light-novel-vol-5-ebook/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[The Only Thing I'd Do in a No-Boys-Allowed Game World](https://yenpress.com/titles/9798855443677-the-only-thing-i-d-do-in-a-no-boys-allowed-game-world-vol-5-novel "Yen Press")|5|Yen Press|🖥️📖|
 |Apr 13|[The Tale of a Little Alchemist Blessed by the Spirits](https://sevenseasentertainment.com/books/the-tale-of-a-little-alchemist-blessed-by-the-spirits-light-novel-vol-5/ "Seven Seas Entertainment")|5|Seven Seas Entertainment|🖥️📖|
 |Apr 13|[This Is the Wizard's Secret Weapon](https://yenpress.com/titles/9798855418934-this-is-the-wizard-s-secret-weapon-vol-3-light-novel "Yen Press")|3|Yen Press|🖥️📖|
