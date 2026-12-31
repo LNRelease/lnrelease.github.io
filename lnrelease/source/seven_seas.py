@@ -70,6 +70,9 @@ def parse(session: Session, link: str, series: Series, refresh: int) -> set[Info
                 title = f'{match.group("name")} Vol. {match.group("volume")}'
                 format = match.group('format') or 'Physical'
                 digital_date = None
+            elif title.endswith(' [Ebook]'):
+                digital_date = physical_date
+                physical_date = None
 
         if physical_date:
             info.add(Info(series.key, volume_link, NAME, NAME, title, index, format, isbn, physical_date))
