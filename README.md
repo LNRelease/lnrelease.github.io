@@ -99,7 +99,6 @@
 
 |Date|Series|Volume|Publisher|Type|
 |:---:|---|:---:|---|:---:|
-|Jan 01|[An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](https://j-novel.club/series/an-introvert-s-hookup-hiccups#volume-14 "J-Novel Club")|14|J-Novel Club|🖥️|
 |Jan 02|[Living It Up in Another World Until I Get Bored](https://hanashi.media/ebooks/living-it-up-in-another-world-until-i-get-bored-vol-1-a-thirty-something-nobodys-carefree-life "Hanashi Media")|1|Hanashi Media|🖥️|
 |Jan 04|[Black Summoner](https://j-novel.club/series/black-summoner#volume-23 "J-Novel Club")|23|J-Novel Club|🖥️|
 |Jan 04|[Flung into a New World? Time to Lift the 200-Year Curse!](https://j-novel.club/series/flung-into-a-new-world-time-to-lift-the-200-year-curse#volume-6 "J-Novel Club")|6|J-Novel Club|🖥️|
@@ -312,8 +311,10 @@
 |Apr 02|[I'm Just a Villager, So What?](https://hanashi.media/ebooks/im-just-a-villager-so-what-vol-7 "Hanashi Media")|7|Hanashi Media|🖥️|
 |Apr 02|[Reincarnated as a Poor Farmer in Another World](https://hanashi.media/ebooks/reincarnated-as-a-poor-farmer-in-another-world-vol-4 "Hanashi Media")|4|Hanashi Media|🖥️|
 |Apr 02|[The Tiny Witch from the Deep Woods](https://j-novel.club/series/the-tiny-witch-from-the-deep-woods#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
+|Apr 05|[An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](https://j-novel.club/series/an-introvert-s-hookup-hiccups#volume-14 "J-Novel Club")|14|J-Novel Club|🖥️|
 |Apr 06|[Disowned but Not Disheartened! Life Is Good with Overpowered Magic](https://j-novel.club/series/disowned-but-not-disheartened-life-is-good-with-overpowered-magic#volume-5 "J-Novel Club")|5|J-Novel Club|🖥️|
 |Apr 08|[I'm Running for Crown Princess, but All I Want is a Steady Paycheck!](https://sevenseasentertainment.com/books/im-running-for-crown-princess-but-all-i-want-is-a-steady-paycheck-light-novel-vol-2-ebook/ "Seven Seas Entertainment")|2|Seven Seas Entertainment|🖥️|
+|Apr 09|[The Fearsome Witch Teaches in Another World](https://j-novel.club/series/the-fearsome-witch-teaches-in-another-world#volume-7 "J-Novel Club")|7|J-Novel Club|🖥️|
 |Apr 09|[The Side Character Who Thought He Was the Protagonist Mistook the Real Hero for a Side Character and Accidentally Won Everything](https://hanashi.media/ebooks/the-side-character-who-thought-he-was-the-protagonist-vol-3 "Hanashi Media")|3|Hanashi Media|🖥️|
 |Apr 09|[Welcome to Your New Workplace](https://hanashi.media/ebooks/welcome-to-your-new-workplace-vol-1 "Hanashi Media")|1|Hanashi Media|🖥️|
 |Apr 12|[Campfire Cooking in Another World with My Absurd Skill](https://j-novel.club/series/campfire-cooking-in-another-world-with-my-absurd-skill#volume-15 "J-Novel Club")|15-16|J-Novel Club|📖|
